@@ -1,40 +1,41 @@
-🎵 Spotify Clone
+# 🎵 Spotify Web Player Clone
 
-A web-based Spotify UI clone built with HTML and CSS, showcasing a music streaming interface inspired by the original Spotify design.
+A responsive Spotify Web Player clone built using **HTML** and **CSS**.
+This project focuses on layout structure, responsiveness, and clean UI design
+inspired by Spotify’s web player.
 
-📸 Preview
+---
 
-(screenshot ka link ya GitHub Pages live link yaha daalo)
-Live Demo
+## 🚀 Live Demo
+👉 https://your-username.github.io/your-repo-name/
 
-🚀 Features
+---
 
-Spotify-like landing page design(same as spotify home page)
+## 🛠 Tech Stack
+- HTML5
+- CSS3 (Flexbox, Media Queries)
+- Font Awesome Icons
+- Google Fonts (Montserrat)
 
-Responsive layout for desktop & mobile
+---
 
-Attractive album and playlist section
+## ✨ Features
+- Fully responsive layout (Desktop, Tablet & Mobile)
+- Sidebar navigation (Desktop)
+- Sticky top navigation
+- Music player fixed at bottom
+- Card-based playlist UI
+- Clean and modern Spotify-inspired design
 
-Hover effects for interactive UI
+---
 
-Asset folder containing all images/icons
+## 📱 Responsiveness
+This project is **fully responsive**:
+- Sidebar hides on smaller screens
+- Cards stack vertically on mobile
+- Music player adapts to mobile layout
+- Uses mobile-first responsive principles
 
-🛠️ Tech Stack
+---
 
-HTML5
-
-CSS3
-
-Assets (Images, Icons)
-
-📂 Project Structure
-├── index.html
-├── style.css
-├── assets/
-│   ├── images/
-│   └── icons/
-└── README.md
-📄 License
-
-This project is for educational purposes only and is not affiliated with Spotify.
-for live demo click here:https://riteshjha2244.github.io/Spotify_Clone/
+## 📂 Project Structure
