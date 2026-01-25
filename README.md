@@ -7,7 +7,7 @@ inspired by Spotify’s web player.
 ---
 
 ## 🚀 Live Demo
-👉 
+👉 riteshjha2244.github.io/Spotify_Clone/
 
 ---
 
